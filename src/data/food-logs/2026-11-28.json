@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-28",
+  "weight": null,
+  "items": [
+    {
+      "id": "2026-11-28-cracker-barrel-country-boy-eggs",
+      "time": "Breakfast",
+      "name": "Cracker Barrel Country Boy — three fried eggs (appear over easy)",
+      "estimated": true,
+      "calories": 220,
+      "protein": 20,
+      "fat": 14,
+      "carbs": 3,
+      "source": "https://app.everybite.com/widget/c8c10a83",
+      "note": "User reported Country Boy with steak tips, grits and hashbrown casserole; photo shows three fried eggs, apparently over easy. Official current Cracker Barrel nutrition guide linked from https://www.crackerbarrel.com/nutrition, retrieved November 28, 2026. The Country Boy customization with only mandatory Fried Eggs selected shows 220 kcal, protein 20 g, fat 14 g, carbs 3 g. All optional sides and meats were unchecked. Standard portion assumed; no additional cooking fat added to restaurant prepared-egg nutrition. No exact clock time reported."
+    },
+    {
+      "id": "2026-11-28-cracker-barrel-country-boy-steak-tips",
+      "time": "Breakfast",
+      "name": "Cracker Barrel Country Boy — sirloin steak tips",
+      "estimated": true,
+      "calories": 300,
+      "protein": 27,
+      "fat": 22,
+      "carbs": 0,
+      "source": "https://app.everybite.com/widget/c8c10a83",
+      "note": "One standard Country Boy Sirloin Steak Tips option assumed, consistent with reported meal and photo; not an image-derived meat weight. Official current EveryBite guide linked by Cracker Barrel, retrieved November 28, 2026: selecting only Sirloin Steak Tips in addition to mandatory Fried Eggs changes Nutrition from 220 kcal / 20 g protein / 14 g fat / 3 g carbs to 520 kcal / 47 g protein / 36 g fat / 3 g carbs. Component calculated by subtraction: 300 kcal / 27 g protein / 22 g fat / 0 g carbs. Published rounded values retained, not a laboratory measurement. This is NOT the Steak & Egg Hashbrown Casserole entree."
+    },
+    {
+      "id": "2026-11-28-cracker-barrel-grits",
+      "time": "Breakfast",
+      "name": "Cracker Barrel coarse ground grits — one breakfast side",
+      "estimated": true,
+      "calories": 100,
+      "protein": 1,
+      "fat": 4,
+      "carbs": 15,
+      "source": "https://app.everybite.com/widget/c8c10a83",
+      "note": "Official current Classic Breakfast Sides > Coarse Ground Grits, only Grits selected: 100 kcal, protein 1 g, fat 4 g, carbs 15 g; retrieved November 28, 2026. One standard restaurant serving assumed for the reported bowl. Prepared restaurant nutrition includes its recipe; no separately added butter assumed."
+    },
+    {
+      "id": "2026-11-28-cracker-barrel-hashbrown-casserole",
+      "time": "Breakfast",
+      "name": "Cracker Barrel hashbrown casserole — one breakfast side",
+      "estimated": true,
+      "calories": 140,
+      "protein": 3,
+      "fat": 8,
+      "carbs": 16,
+      "source": "https://app.everybite.com/widget/c8c10a83",
+      "note": "Official current Classic Breakfast Sides > Hashbrown Casserole standalone entry: 140 kcal, protein 3 g, fat 8 g, carbs 16 g; retrieved November 28, 2026. One standard side assumed, not the Steak & Egg Hashbrown Casserole entree. Guide has an unresolved small inconsistency: the Country Boy casserole toggle adds 140 kcal / 3 g protein / 8 g fat but 15 g carbs (18 minus 3), versus 16 g in the named standalone side. Standalone side values used consistently here; not blended."
+    }
+  ],
+  "workouts": [],
+  "complete_day": false,
+  "note": "Actual reported breakfast: Country Boy with steak tips, grits and hashbrown casserole. Standard official component portions used, with photo supporting food identity rather than precise portion weights. Restaurant portions and exact egg preparation remain estimates. No biscuits, gravy, extra butter, creamers or drinks logged: background table items do not establish consumption. No bundled meal calorie total added, avoiding double counting. Day remains incomplete; no exact meal time reported."
+}
