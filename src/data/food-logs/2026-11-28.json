@@ -5,7 +5,7 @@
     {
       "id": "2026-11-28-cracker-barrel-country-boy-eggs",
       "time": "Breakfast",
-      "name": "Cracker Barrel Country Boy — three fried eggs (appear over easy)",
+      "name": "Cracker Barrel Country Boy \u2014 three fried eggs (appear over easy)",
       "estimated": true,
       "calories": 220,
       "protein": 20,
@@ -17,7 +17,7 @@
     {
       "id": "2026-11-28-cracker-barrel-country-boy-steak-tips",
       "time": "Breakfast",
-      "name": "Cracker Barrel Country Boy — sirloin steak tips",
+      "name": "Cracker Barrel Country Boy \u2014 sirloin steak tips",
       "estimated": true,
       "calories": 300,
       "protein": 27,
@@ -29,7 +29,7 @@
     {
       "id": "2026-11-28-cracker-barrel-grits",
       "time": "Breakfast",
-      "name": "Cracker Barrel coarse ground grits — one breakfast side",
+      "name": "Cracker Barrel coarse ground grits \u2014 one breakfast side",
       "estimated": true,
       "calories": 100,
       "protein": 1,
@@ -41,7 +41,7 @@
     {
       "id": "2026-11-28-cracker-barrel-hashbrown-casserole",
       "time": "Breakfast",
-      "name": "Cracker Barrel hashbrown casserole — one breakfast side",
+      "name": "Cracker Barrel hashbrown casserole \u2014 one breakfast side",
       "estimated": true,
       "calories": 140,
       "protein": 3,
@@ -49,9 +49,93 @@
       "carbs": 16,
       "source": "https://app.everybite.com/widget/c8c10a83",
       "note": "Official current Classic Breakfast Sides > Hashbrown Casserole standalone entry: 140 kcal, protein 3 g, fat 8 g, carbs 16 g; retrieved November 28, 2026. One standard side assumed, not the Steak & Egg Hashbrown Casserole entree. Guide has an unresolved small inconsistency: the Country Boy casserole toggle adds 140 kcal / 3 g protein / 8 g fat but 15 g carbs (18 minus 3), versus 16 g in the named standalone side. Standalone side values used consistently here; not blended."
+    },
+    {
+      "id": "2026-11-28-chipotle-double-smoked-brisket",
+      "time": "",
+      "name": "Chipotle bowl \u2014 double smoked brisket",
+      "estimated": true,
+      "calories": 720,
+      "protein": 44,
+      "fat": 54,
+      "carbs": 12,
+      "source": "https://www.chipotle.com/nutrition-calculator/burrito-bowl",
+      "note": "One bowl shown in two photos; user explicitly reported double smoked brisket, brown rice, black beans, corn salsa, sour cream, cheese and guacamole. Official current Chipotle bowl nutrition calculator retrieved directly November 28, 2026: one standard serving of this ingredient is 360 kcal, 22 g protein, 27 g fat, 6 g carbs; multiplier 2. Only meat is doubled; one standard portion of every other ingredient assumed. No extra guacamole or cheese inferred from surface coverage. Whole bowl assumed eaten unless corrected. No tortilla, chips or drink included. No meal time reported. Actual restaurant scoops may vary."
+    },
+    {
+      "id": "2026-11-28-chipotle-brown-rice",
+      "time": "",
+      "name": "Chipotle bowl \u2014 brown rice",
+      "estimated": true,
+      "calories": 210,
+      "protein": 4,
+      "fat": 6,
+      "carbs": 36,
+      "source": "https://www.chipotle.com/nutrition-calculator/burrito-bowl",
+      "note": "One bowl shown in two photos; user explicitly reported double smoked brisket, brown rice, black beans, corn salsa, sour cream, cheese and guacamole. Official current Chipotle bowl nutrition calculator retrieved directly November 28, 2026: one standard serving of this ingredient is 210 kcal, 4 g protein, 6 g fat, 36 g carbs; multiplier 1. Only meat is doubled; one standard portion of every other ingredient assumed. No extra guacamole or cheese inferred from surface coverage. Whole bowl assumed eaten unless corrected. No tortilla, chips or drink included. No meal time reported. Actual restaurant scoops may vary."
+    },
+    {
+      "id": "2026-11-28-chipotle-black-beans",
+      "time": "",
+      "name": "Chipotle bowl \u2014 black beans",
+      "estimated": true,
+      "calories": 130,
+      "protein": 8,
+      "fat": 2,
+      "carbs": 22,
+      "source": "https://www.chipotle.com/nutrition-calculator/burrito-bowl",
+      "note": "One bowl shown in two photos; user explicitly reported double smoked brisket, brown rice, black beans, corn salsa, sour cream, cheese and guacamole. Official current Chipotle bowl nutrition calculator retrieved directly November 28, 2026: one standard serving of this ingredient is 130 kcal, 8 g protein, 2 g fat, 22 g carbs; multiplier 1. Only meat is doubled; one standard portion of every other ingredient assumed. No extra guacamole or cheese inferred from surface coverage. Whole bowl assumed eaten unless corrected. No tortilla, chips or drink included. No meal time reported. Actual restaurant scoops may vary."
+    },
+    {
+      "id": "2026-11-28-chipotle-corn-salsa",
+      "time": "",
+      "name": "Chipotle bowl \u2014 roasted chili-corn salsa",
+      "estimated": true,
+      "calories": 80,
+      "protein": 3,
+      "fat": 2,
+      "carbs": 16,
+      "source": "https://www.chipotle.com/nutrition-calculator/burrito-bowl",
+      "note": "One bowl shown in two photos; user explicitly reported double smoked brisket, brown rice, black beans, corn salsa, sour cream, cheese and guacamole. Official current Chipotle bowl nutrition calculator retrieved directly November 28, 2026: one standard serving of this ingredient is 80 kcal, 3 g protein, 2 g fat, 16 g carbs; multiplier 1. Only meat is doubled; one standard portion of every other ingredient assumed. No extra guacamole or cheese inferred from surface coverage. Whole bowl assumed eaten unless corrected. No tortilla, chips or drink included. No meal time reported. Actual restaurant scoops may vary."
+    },
+    {
+      "id": "2026-11-28-chipotle-sour-cream",
+      "time": "",
+      "name": "Chipotle bowl \u2014 sour cream",
+      "estimated": true,
+      "calories": 110,
+      "protein": 2,
+      "fat": 9,
+      "carbs": 2,
+      "source": "https://www.chipotle.com/nutrition-calculator/burrito-bowl",
+      "note": "One bowl shown in two photos; user explicitly reported double smoked brisket, brown rice, black beans, corn salsa, sour cream, cheese and guacamole. Official current Chipotle bowl nutrition calculator retrieved directly November 28, 2026: one standard serving of this ingredient is 110 kcal, 2 g protein, 9 g fat, 2 g carbs; multiplier 1. Only meat is doubled; one standard portion of every other ingredient assumed. No extra guacamole or cheese inferred from surface coverage. Whole bowl assumed eaten unless corrected. No tortilla, chips or drink included. No meal time reported. Actual restaurant scoops may vary."
+    },
+    {
+      "id": "2026-11-28-chipotle-cheese",
+      "time": "",
+      "name": "Chipotle bowl \u2014 cheese",
+      "estimated": true,
+      "calories": 110,
+      "protein": 6,
+      "fat": 8,
+      "carbs": 1,
+      "source": "https://www.chipotle.com/nutrition-calculator/burrito-bowl",
+      "note": "One bowl shown in two photos; user explicitly reported double smoked brisket, brown rice, black beans, corn salsa, sour cream, cheese and guacamole. Official current Chipotle bowl nutrition calculator retrieved directly November 28, 2026: one standard serving of this ingredient is 110 kcal, 6 g protein, 8 g fat, 1 g carbs; multiplier 1. Only meat is doubled; one standard portion of every other ingredient assumed. No extra guacamole or cheese inferred from surface coverage. Whole bowl assumed eaten unless corrected. No tortilla, chips or drink included. No meal time reported. Actual restaurant scoops may vary."
+    },
+    {
+      "id": "2026-11-28-chipotle-guacamole",
+      "time": "",
+      "name": "Chipotle bowl \u2014 guacamole",
+      "estimated": true,
+      "calories": 230,
+      "protein": 2,
+      "fat": 22,
+      "carbs": 8,
+      "source": "https://www.chipotle.com/nutrition-calculator/burrito-bowl",
+      "note": "One bowl shown in two photos; user explicitly reported double smoked brisket, brown rice, black beans, corn salsa, sour cream, cheese and guacamole. Official current Chipotle bowl nutrition calculator retrieved directly November 28, 2026: one standard serving of this ingredient is 230 kcal, 2 g protein, 22 g fat, 8 g carbs; multiplier 1. Only meat is doubled; one standard portion of every other ingredient assumed. No extra guacamole or cheese inferred from surface coverage. Whole bowl assumed eaten unless corrected. No tortilla, chips or drink included. No meal time reported. Actual restaurant scoops may vary."
     }
   ],
   "workouts": [],
   "complete_day": false,
-  "note": "Actual reported breakfast: Country Boy with steak tips, grits and hashbrown casserole. Standard official component portions used, with photo supporting food identity rather than precise portion weights. Restaurant portions and exact egg preparation remain estimates. No biscuits, gravy, extra butter, creamers or drinks logged: background table items do not establish consumption. No bundled meal calorie total added, avoiding double counting. Day remains incomplete; no exact meal time reported."
+  "note": "Actual reported breakfast: Country Boy with steak tips, grits and hashbrown casserole. Standard official component portions used, with photo supporting food identity rather than precise portion weights. Restaurant portions and exact egg preparation remain estimates. No biscuits, gravy, extra butter, creamers or drinks logged: background table items do not establish consumption. No bundled meal calorie total added, avoiding double counting. Day remains incomplete; no exact meal time reported. Also reported one Chipotle bowl (two photos of the same bowl), with double smoked brisket and standard portions of brown rice, black beans, corn salsa, sour cream, cheese and guacamole. Whole bowl assumed eaten; no exact time supplied. Official calculator values used; scooped portions remain estimates. No tortilla, chips or drink added."
 }
