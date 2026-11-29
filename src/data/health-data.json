@@ -8725,10 +8725,10 @@
       "steps": null,
       "caloriesBurned": null,
       "restingHR": null,
-      "calories": 995,
-      "protein": 69,
-      "fat": 54,
-      "carbs": 56,
+      "calories": 1510.0,
+      "protein": 84,
+      "fat": 89.5,
+      "carbs": 91.0,
       "meals": [
         {
           "id": "2026-11-29-cracker-barrel-country-boy-eggs",
@@ -8801,6 +8801,54 @@
           "carbs": 0,
           "source": "https://app.everybite.com/widget/c8c10a83",
           "note": "User reported biscuit with butter but did not specify amount. Explicit estimate: ONE standard restaurant butter serving/pat, using official Misc. > Real Butter entry (ingredient: Butter Cup, whipped), independently retrieved November 29, 2026: 35 kcal / P0 F4 C0 g. This is an assumed serving, NOT a measured pat or a confirmed gram weight. No additional butter on other foods inferred."
+        },
+        {
+          "id": "2026-11-29-7eleven-spicy-bite-frank",
+          "time": "Snack / meal (time not reported)",
+          "name": "7-Eleven Spicy Bite \u2014 one regular frank, bun separate",
+          "estimated": true,
+          "calories": 270,
+          "protein": 11,
+          "fat": 24,
+          "carbs": 2,
+          "source": "https://www.calorieking.com/us/en/foods/f/calories-in-sandwiches-burgers-spicy-bite-hot-dog-frank-only/SSqzlWYfSkCS3PotYKzAlg",
+          "note": "User confirmed one 7-Eleven Spicy Bite on a bun. Regular frank reference: CalorieKing one link (3.2 oz), frank ONLY, 270 kcal / P11 F24 C2 g; independently retrieved November 29, 2026. 7-Eleven US nutritional-information page returned No data available and official product searches did not yield a current Spicy Bite panel. Third-party reference used explicitly, not claimed current official nutrition. Actual frank weight not measured; regular 3.2-oz serving is an estimate, not the quarter-pound variant. Conflicting 425-kcal no-bun entry not used without matching serving evidence. Bun and sauces counted separately once. No clock time reported."
+        },
+        {
+          "id": "2026-11-29-7eleven-hot-dog-bun",
+          "time": "Snack / meal (time not reported)",
+          "name": "7-Eleven hot dog bun \u2014 one",
+          "estimated": true,
+          "calories": 120,
+          "protein": 4,
+          "fat": 1.5,
+          "carbs": 24,
+          "source": "https://foods.fatsecret.com/calories-nutrition/7-eleven/hot-dog-bun",
+          "note": "One bun explicitly confirmed. FatSecret public 7-Eleven Hot Dog Bun entry retrieved November 29, 2026: one bun 120 kcal / P4 F1.5 C24 g. Third-party standard-bun estimate; exact store bun size and current formula not verified. Bun is not included in the frank-only entry, so counted exactly once."
+        },
+        {
+          "id": "2026-11-29-7eleven-mayonnaise",
+          "time": "Snack / meal (time not reported)",
+          "name": "Mayonnaise \u2014 estimated 1 tablespoon",
+          "estimated": true,
+          "calories": 90,
+          "protein": 0,
+          "fat": 10,
+          "carbs": 0,
+          "source": "https://www.hellmanns.com/us/en/p/real-mayonnaise.html/00048001213487",
+          "note": "User accepted estimating mayo as about ONE tablespoon; not a measured amount. Brand unknown. Hellmann's Real Mayonnaise used only as a full-fat mayonnaise proxy: 1 tbsp (13 g), 90 kcal / P0 F10 C0 g. Official manufacturer nutrition retrieved in indexed search result November 29, 2026; direct page access returned 403. Does not assert Hellmann's was consumed."
+        },
+        {
+          "id": "2026-11-29-7eleven-bbq-sauce",
+          "time": "Snack / meal (time not reported)",
+          "name": "BBQ sauce \u2014 estimated 1 tablespoon",
+          "estimated": true,
+          "calories": 35.0,
+          "protein": 0,
+          "fat": 0,
+          "carbs": 9.0,
+          "source": "https://www.sweetbabyrays.com/sauces/bbq-sauces/original-barbecue-sauce",
+          "note": "User accepted estimating BBQ sauce as about ONE tablespoon; not a measured amount. Brand unknown. Sweet Baby Ray's Original used only as a standard sweet BBQ sauce proxy. Official manufacturer embedded nutrition independently retrieved November 29, 2026: 2 tbsp (36 g) 70 kcal / P0 F0 C18 g; half serving gives 35 kcal / P0 F0 C9 g. Does not assert this brand was consumed."
         }
       ],
       "weight": null,
