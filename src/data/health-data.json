@@ -8719,6 +8719,95 @@
       "nutrition_source": "food-logs/2026-11-28.json",
       "macros_complete": true,
       "complete_day": false
+    },
+    {
+      "date": "2026-11-29",
+      "steps": null,
+      "caloriesBurned": null,
+      "restingHR": null,
+      "calories": 995,
+      "protein": 69,
+      "fat": 54,
+      "carbs": 56,
+      "meals": [
+        {
+          "id": "2026-11-29-cracker-barrel-country-boy-eggs",
+          "time": "Breakfast",
+          "name": "Cracker Barrel Country Boy \u2014 three eggs, fried preparation assumed",
+          "estimated": true,
+          "calories": 220,
+          "protein": 20,
+          "fat": 14,
+          "carbs": 3,
+          "source": "https://app.everybite.com/widget/c8c10a83",
+          "note": "Country Boy standard three eggs included. Fried preparation explicitly ASSUMED from previous visit; user did not restate egg preparation today. Current official guide linked from https://www.crackerbarrel.com/nutrition independently retrieved November 29, 2026: Country Boy mandatory Fried Eggs only, all optional ingredients unchecked, Nutrition 220 kcal / P20 F14 C3 g. Standard portion assumed; no separately added cooking fat. No exact clock time reported."
+        },
+        {
+          "id": "2026-11-29-cracker-barrel-country-boy-sugar-cured-ham",
+          "time": "Breakfast",
+          "name": "Cracker Barrel Country Boy \u2014 sugar-cured ham",
+          "estimated": true,
+          "calories": 400,
+          "protein": 43,
+          "fat": 22,
+          "carbs": 2,
+          "source": "https://app.everybite.com/widget/c8c10a83",
+          "note": "User explicitly reported sugar-cured ham, NOT country ham. One standard Country Boy meat-option portion assumed, not a small breakfast side or a measured weight. Official widget independently retrieved November 29, 2026: mandatory fried eggs alone 220 kcal / P20 F14 C3 g; toggling ONLY Sugar Cured Ham yields 620 kcal / P63 F36 C5 g. Ham calculated as selected minus base: 400 kcal / P43 F22 C2 g. Country Ham and all other optional ingredients unchecked. Rounded published nutrient values retained."
+        },
+        {
+          "id": "2026-11-29-cracker-barrel-hashbrown-casserole",
+          "time": "Breakfast",
+          "name": "Cracker Barrel hashbrown casserole \u2014 one breakfast side",
+          "estimated": true,
+          "calories": 140,
+          "protein": 3,
+          "fat": 8,
+          "carbs": 16,
+          "source": "https://app.everybite.com/widget/c8c10a83",
+          "note": "One standard side assumed for reported hashbrown casserole. Official Classic Breakfast Sides standalone entry independently retrieved November 29, 2026: 140 kcal / P3 F8 C16 g. Country Boy toggle separately verified: eggs plus casserole 360 kcal / P23 F22 C18, implying casserole C15 rather than standalone C16. Unresolved guide inconsistency disclosed; standalone side used consistently, not blended. Not the Steak & Egg Hashbrown Casserole entree."
+        },
+        {
+          "id": "2026-11-29-cracker-barrel-fresh-fruit",
+          "time": "Breakfast",
+          "name": "Cracker Barrel fresh fruit \u2014 one side",
+          "estimated": true,
+          "calories": 60,
+          "protein": 0,
+          "fat": 0,
+          "carbs": 15,
+          "source": "https://app.everybite.com/widget/c8c10a83",
+          "note": "One standard fresh-fruit side assumed for reported fruit. Official Premium Breakfast Sides > Fresh Fruit independently retrieved November 29, 2026: 60 kcal / P0 F0 C15 g. Guide ingredients blueberries, pineapple and strawberries; actual mix and weight not measured. Not fried apples."
+        },
+        {
+          "id": "2026-11-29-cracker-barrel-one-biscuit",
+          "time": "Breakfast",
+          "name": "Cracker Barrel buttermilk biscuit \u2014 one",
+          "estimated": true,
+          "calories": 140,
+          "protein": 3,
+          "fat": 6,
+          "carbs": 20,
+          "source": "https://app.everybite.com/widget/c8c10a83",
+          "note": "User explicitly confirmed ONE biscuit. Official Breads > Biscuit (1 each), only Buttermilk Biscuits selected, independently retrieved November 29, 2026: 140 kcal / P3 F6 C20 g. Standard restaurant biscuit size assumed; butter counted separately. No extra biscuits, gravy or jam."
+        },
+        {
+          "id": "2026-11-29-cracker-barrel-butter",
+          "time": "Breakfast",
+          "name": "Cracker Barrel real butter \u2014 one restaurant serving assumed",
+          "estimated": true,
+          "calories": 35,
+          "protein": 0,
+          "fat": 4,
+          "carbs": 0,
+          "source": "https://app.everybite.com/widget/c8c10a83",
+          "note": "User reported biscuit with butter but did not specify amount. Explicit estimate: ONE standard restaurant butter serving/pat, using official Misc. > Real Butter entry (ingredient: Butter Cup, whipped), independently retrieved November 29, 2026: 35 kcal / P0 F4 C0 g. This is an assumed serving, NOT a measured pat or a confirmed gram weight. No additional butter on other foods inferred."
+        }
+      ],
+      "weight": null,
+      "workouts": [],
+      "nutrition_source": "food-logs/2026-11-29.json",
+      "macros_complete": true,
+      "complete_day": false
     }
   ]
 }
