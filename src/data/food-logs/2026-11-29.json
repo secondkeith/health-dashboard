@@ -121,9 +121,39 @@
       "carbs": 9.0,
       "source": "https://www.sweetbabyrays.com/sauces/bbq-sauces/original-barbecue-sauce",
       "note": "User accepted estimating BBQ sauce as about ONE tablespoon; not a measured amount. Brand unknown. Sweet Baby Ray's Original used only as a standard sweet BBQ sauce proxy. Official manufacturer embedded nutrition independently retrieved November 29, 2026: 2 tbsp (36 g) 70 kcal / P0 F0 C18 g; half serving gives 35 kcal / P0 F0 C9 g. Does not assert this brand was consumed."
+    },
+    {
+      "id": "2026-11-29-party-mix-provisional-whole-bag",
+      "time": "Snack (time not reported)",
+      "name": "Party mix \u2014 whole bag provisionally logged",
+      "estimated": true,
+      "servings": 4.5,
+      "serving_grams": 28,
+      "grams": 126.0,
+      "portion": "Entire bag provisionally, 4.5 labeled servings; adjust for leftovers later",
+      "source": "User-provided package Nutrition Facts photo, independently read November 29, 2026",
+      "fiber": null,
+      "fiber_label": "Less than 4.5 g per whole bag (label: less than 1 g per serving)",
+      "fiber_upper_bound_g": 4.5,
+      "fiber_upper_bound_exclusive": true,
+      "note": "User explicitly requested: Put the whole bag for now. Provisional full-bag accounting, NOT confirmation that the bag was finished. Actual amount remains undecided; adjust this same stable item for leftovers later. Brand unknown; party mix identified by user. Label photo independently inspected: 4.5 servings per container; serving 1 oz (28 g/about 3/4 cup). Every listed nutrient multiplied by 4.5. Fiber is LESS THAN 1 g per serving, retained as less than 4.5 g for the bag, not an exact fiber value. No exact eating time inferred.",
+      "calories": 630.0,
+      "fat": 36.0,
+      "saturated_fat": 9.0,
+      "trans_fat": 0.0,
+      "cholesterol_mg": 0.0,
+      "sodium_mg": 1080.0,
+      "carbs": 72.0,
+      "sugar": 4.5,
+      "added_sugar": 0.0,
+      "protein": 9.0,
+      "vitamin_d_mcg": 0.0,
+      "calcium_mg": 90.0,
+      "iron_mg": 3.15,
+      "potassium_mg": 225.0
     }
   ],
   "workouts": [],
   "complete_day": false,
-  "note": "New November 29 breakfast, not an edit of November 28. User reported Country Boy breakfast with sugar-cured ham, hashbrown casserole, fruit, and one biscuit with butter. Standard three eggs included; fried preparation assumed from previous visit, not restated today. Standard Country Boy ham portion and one standard serving of each side assumed. Biscuit count confirmed as one; butter amount assumed one restaurant serving. Current official EveryBite guide independently checked November 29. No grits, gravy, jam, drinks or extra biscuits logged. No exact meal time invented; day remains incomplete. Later report: one Spicy Bite on a bun with mayo and BBQ sauce confirmed; condiment estimates of about one tablespoon each accepted, not measured. Regular frank and bun use explicitly identified third-party references; condiment brands are proxies. No additional meal time inferred."
+  "note": "New November 29 breakfast, not an edit of November 28. User reported Country Boy breakfast with sugar-cured ham, hashbrown casserole, fruit, and one biscuit with butter. Standard three eggs included; fried preparation assumed from previous visit, not restated today. Standard Country Boy ham portion and one standard serving of each side assumed. Biscuit count confirmed as one; butter amount assumed one restaurant serving. Current official EveryBite guide independently checked November 29. No grits, gravy, jam, drinks or extra biscuits logged. No exact meal time invented; day remains incomplete. Later report: one Spicy Bite on a bun with mayo and BBQ sauce confirmed; condiment estimates of about one tablespoon each accepted, not measured. Regular frank and bun use explicitly identified third-party references; condiment brands are proxies. No additional meal time inferred. Party mix added provisionally as the whole 4.5-serving bag at user request; actual amount not yet decided, not confirmed finished, adjust later for leftovers."
 }
