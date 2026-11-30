@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-30",
+  "weight": null,
+  "items": [
+    {
+      "id": "2026-11-30-breakfast-fried-eggs",
+      "time": "Breakfast",
+      "name": "Two fried eggs",
+      "estimated": true,
+      "grams": 92,
+      "calories": 180.3,
+      "protein": 12.5,
+      "fat": 13.7,
+      "carbs": 0.8,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg01.pdf",
+      "note": "User count TWO wins. Photo shows fried eggs with broken/runny yolks, not cheese. Assume two large eggs, 46 g cooked each. USDA NDB 01128 cooked fried egg includes cooking fat; no separate butter/oil counted. USDA SR28 primary PDF independently retrieved November 30, 2026. Grams are estimates, not measured. Restaurant/brand unidentified; no exact eating time reported."
+    },
+    {
+      "id": "2026-11-30-breakfast-sausage-patties",
+      "time": "Breakfast",
+      "name": "Three sausage patties \u2014 pork assumed",
+      "estimated": true,
+      "grams": 135,
+      "calories": 438.8,
+      "protein": 25.0,
+      "fat": 36.8,
+      "carbs": 1.9,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg07.pdf",
+      "note": "User count THREE wins. Photo-based high-side portion: about 45 g cooked per medium patty, 135 g total. Pork is an explicit assumption, not verified meat identity. USDA NDB 07064 pork sausage link/patty cooked pan-fried, not raw sausage or microwaved sausage. No extra oil. USDA SR28 primary PDF independently retrieved November 30, 2026. Grams are estimates, not measured. Restaurant/brand unidentified; no exact eating time reported."
+    },
+    {
+      "id": "2026-11-30-breakfast-hash-brown",
+      "time": "Breakfast",
+      "name": "One fried hash brown patty",
+      "estimated": true,
+      "grams": 70,
+      "calories": 153.3,
+      "protein": 1.9,
+      "fat": 8.1,
+      "carbs": 20.0,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg11.pdf",
+      "note": "User count ONE wins. Rectangular fried potato patty, assumed 70 g cooked. USDA NDB 11391 hash brown frozen plain prepared pan-fried in canola oil is a generic cooked-fried composition proxy, not an identified patty brand or confirmed frying oil. Its fat already included; no extra oil. USDA SR28 primary PDF independently retrieved November 30, 2026. Grams are estimates, not measured. Restaurant/brand unidentified; no exact eating time reported."
+    },
+    {
+      "id": "2026-11-30-breakfast-fresh-fruit",
+      "time": "Breakfast",
+      "name": "Mixed fresh fruit \u2014 about 1 cup",
+      "estimated": true,
+      "grams": 170,
+      "calories": 65.5,
+      "protein": 1.0,
+      "fat": 0.4,
+      "carbs": 16.4,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg09.pdf",
+      "note": "Photo-based mix of strawberries, honeydew, pineapple and blueberries, about 3/4\u20131 cup; use 170 g, roughly 1 cup. Modeled edible grams: strawberries 60, honeydew 70, pineapple 25, blueberries 15; exact mix unknown. USDA raw fruit NDB 09316, 09184, 09266, 09050 respectively. No syrup or sugar assumed. USDA SR28 primary PDF independently retrieved November 30, 2026. Grams are estimates, not measured. Restaurant/brand unidentified; no exact eating time reported."
+    },
+    {
+      "id": "2026-11-30-breakfast-ketchup",
+      "time": "Breakfast",
+      "name": "Ketchup on eggs and hash brown",
+      "estimated": true,
+      "grams": 20,
+      "calories": 20.2,
+      "protein": 0.2,
+      "fat": 0.0,
+      "carbs": 5.5,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg11.pdf",
+      "note": "Visible ketchup dots estimated at about 1 tablespoon plus a little (20 g total across eggs and hash brown). USDA NDB 11935 catsup; reference tablespoon 17 g. Counted once, not one serving per food. USDA SR28 primary PDF independently retrieved November 30, 2026. Grams are estimates, not measured. Restaurant/brand unidentified; no exact eating time reported."
+    }
+  ],
+  "workouts": [],
+  "complete_day": false,
+  "note": "Photo-based credible high-side breakfast estimate, not stacked component maxima. User reported 2 eggs, 3 sausage patties, one hash brown, and some fruit. No restaurant assigned. No cheese, extra invisible oil, drink or bread logged. Day incomplete."
+}
