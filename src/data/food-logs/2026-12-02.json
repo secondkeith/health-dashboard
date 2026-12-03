@@ -87,10 +87,29 @@
       "sodium_mg": 2864.7,
       "saturated_fat": 9.857560000000001,
       "cholesterol_mg": 248.93,
-      "note": "User confirmed China Chef, Edison and reported this as today's lunch on December 2, 2026. Official restaurant menu independently retrieved: L13 General Tso's Chicken lunch special; served with roast pork fried rice or white rice and choice of soup or canned soda. Logged only the reported pork fried rice and egg drop soup, not an egg roll, soda, crispy noodles or additional sides. Restaurant identity/menu verified, but recipe nutrition and serving weights were NOT supplied. No photo or measured portions. Reasonable high-side lunch model: 250 g cooked fried/sauced chicken, 250 g total pork fried rice (225 g fried-rice base + 25 g roast pork), and one cup egg drop soup (241 g). These are assumptions, not measured or restaurant-published portions. USDA generic cooked-dish references provide composition proxies; sodium and sauce/oil amounts particularly uncertain. All reported meal modeled consumed; no leftovers reported. No exact lunch time invented."
+      "note": "User confirmed China Chef, Edison and reported this as today's lunch on December 2, 2026. Official restaurant menu independently retrieved: L13 General Tso's Chicken lunch special; served with roast pork fried rice or white rice and choice of soup or canned soda. Logged only the reported pork fried rice and egg drop soup, not an egg roll, soda, crispy noodles or additional sides. Restaurant identity/menu verified, but recipe nutrition and serving weights were NOT supplied. No photo or measured portions. Reasonable high-side lunch model: 250 g cooked fried/sauced chicken, 250 g total pork fried rice (225 g fried-rice base + 25 g roast pork), and one cup egg drop soup (241 g). These are assumptions, not measured or restaurant-published portions. USDA generic cooked-dish references provide composition proxies; sodium and sauce/oil amounts particularly uncertain. All reported meal modeled consumed; no leftovers reported. No exact lunch time invented. Follow-up container photos inspected: chicken and rice shared one black round bowl. Empty-container images establish packaging, not original fill, food distribution or grams; existing chicken and rice estimates retained. Soup container looks plausibly pint-sized, but no capacity marking is legible and original fill is unknown. Retain provisional one-cup soup estimate pending capacity/fill clarification rather than doubling nutrients from shape alone. Container photos do not verify any portion weight."
+    },
+    {
+      "id": "2026-12-02-fanta-orange-20floz",
+      "time": "Time not reported",
+      "name": "Fanta Orange soda, one 20 fl oz bottle",
+      "estimated": false,
+      "calories": 270,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 74,
+      "sugar": 73,
+      "added_sugar": 73,
+      "sodium_mg": 80,
+      "fiber": null,
+      "saturated_fat": null,
+      "cholesterol_mg": null,
+      "source": "https://www.coca-cola.com/us/en/brands/fanta/products/orange",
+      "source_record": "Coca-Cola US official Fanta Orange nutrition panel, independently retrieved for this entry: 1 bottle (20 FL OZ), 1 serving per container.",
+      "note": "User reported one 20 oz Fanta Orange soda for December 2, 2026. Standard US regular Orange (not Zero Sugar) 20 fl oz bottle used as the product/serving reference; no package photo supplied. Official label: 270 kcal, 74 g total carbohydrate, 73 g total sugars including 73 g added sugars, 80 mg sodium, 0 g fat and 0 g protein. Label states not a significant source of saturated fat, trans fat, cholesterol, dietary fiber, vitamin D, calcium, iron and potassium; these are not treated as numeric zeros. Label calories retained despite macro-energy mismatch. No exact consumption time reported. Separate beverage addition; lunch unchanged."
     }
   ],
   "workouts": [],
   "complete_day": false,
-  "note": "One reported lunch logged for December 2, 2026. Restaurant confirmed; portion sizes and nutrients estimated, not restaurant-published nutrition. Day incomplete."
+  "note": "One reported lunch logged for December 2, 2026. Restaurant confirmed; portion sizes and nutrients estimated, not restaurant-published nutrition. Day incomplete. One separately reported 20 fl oz regular Fanta Orange added. Container-photo follow-up leaves lunch portions unchanged pending soup capacity/fill clarification; day remains incomplete."
 }
