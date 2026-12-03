@@ -189,9 +189,75 @@
         }
       ],
       "note": "User report: Spinach salad with olives, ranch, and French dressings. Curly fries, sausage with roll and pickle relish. Ranch and French for dipping. Seven photos describe ONE plate and ONE separate dip saucer, not repeated servings. Independently inspected representative full plate and side views. Coherent high-side photo estimate, not stacked maximum portions: 60 g spinach, 70 g green olives, 3 tbsp salad ranch plus 1 tbsp salad French, 170 g cooked curly fries, 100 g cooked sausage, 65 g white roll, 30 g relish. Separate shallow saucer estimated at 3.5 tbsp total (2 ranch + 1.5 French); judged by thin depth, not full bowl capacity. Plate food retained as previously logged. Follow-up leftover dip photo corrects only the separate saucer: estimated half consumed, half remaining, based on a substantial shallow pool. This visual fraction is uncertain and not a measured volume; both dip dressings and all their nutrients are scaled to 50%. Salad dressings and all other components are unchanged. Restaurant, brands, sausage meat/type and dressing recipes unknown; USDA cooked pork bratwurst and official curly-fries reference are nutrient proxies only. No unreported drinks, seconds, extra oil or other food. Exact meal time unknown. Composition references support nutrient estimates, not measured portions."
+    },
+    {
+      "id": "2026-12-01-texas-roadhouse-chicken-critter-salad",
+      "time": "Meal (time not reported)",
+      "name": "Texas Roadhouse Chicken Critter Salad with full Bleu Cheese and Honey French dressing cups",
+      "estimated": true,
+      "components": [
+        {
+          "name": "Chicken Critter Salad, one entree without dressing",
+          "estimated": true,
+          "source": "https://www.nutritionix.com/texas-roadhouse/menu/premium",
+          "source_record": "Texas Roadhouse branded Nutritionix Interactive Nutrition Menu, retrieved for this entry; page Last Updated 11/30/2026. Salad row and Salads - Made-from-Scratch Dressings (3 oz), not 2 oz side-salad portions.",
+          "calories": 690,
+          "fat": 40,
+          "saturated_fat": 17,
+          "cholesterol_mg": 355,
+          "sodium_mg": 1440,
+          "carbs": 27,
+          "fiber": 6,
+          "sugar": 8,
+          "protein": 56,
+          "note": "Standard restaurant serving used; actual portion not weighed. User confirmed all of both dressings. A restaurant serving cup is NOT an 8 fl oz measuring cup. No gram weight inferred."
+        },
+        {
+          "name": "Bleu Cheese Dressing, one full restaurant entree serving cup (menu portion 3 oz)",
+          "estimated": true,
+          "source": "https://www.nutritionix.com/texas-roadhouse/menu/premium",
+          "source_record": "Texas Roadhouse branded Nutritionix Interactive Nutrition Menu, retrieved for this entry; page Last Updated 11/30/2026. Salad row and Salads - Made-from-Scratch Dressings (3 oz), not 2 oz side-salad portions.",
+          "calories": 430,
+          "fat": 45,
+          "saturated_fat": 7,
+          "cholesterol_mg": 25,
+          "sodium_mg": 600,
+          "carbs": 5,
+          "fiber": 0,
+          "sugar": 1,
+          "protein": 3,
+          "note": "Standard restaurant serving used; actual portion not weighed. User confirmed all of both dressings. A restaurant serving cup is NOT an 8 fl oz measuring cup. No gram weight inferred."
+        },
+        {
+          "name": "Honey French Dressing, one full restaurant entree serving cup (menu portion 3 oz)",
+          "estimated": true,
+          "source": "https://www.nutritionix.com/texas-roadhouse/menu/premium",
+          "source_record": "Texas Roadhouse branded Nutritionix Interactive Nutrition Menu, retrieved for this entry; page Last Updated 11/30/2026. Salad row and Salads - Made-from-Scratch Dressings (3 oz), not 2 oz side-salad portions.",
+          "calories": 270,
+          "fat": 11,
+          "saturated_fat": 1.5,
+          "cholesterol_mg": 0,
+          "sodium_mg": 670,
+          "carbs": 45,
+          "fiber": 0,
+          "sugar": 41,
+          "protein": 0,
+          "note": "Standard restaurant serving used; actual portion not weighed. User confirmed all of both dressings. A restaurant serving cup is NOT an 8 fl oz measuring cup. No gram weight inferred."
+        }
+      ],
+      "calories": 1390,
+      "fat": 96,
+      "saturated_fat": 25.5,
+      "cholesterol_mg": 380,
+      "sodium_mg": 2710,
+      "carbs": 77,
+      "fiber": 6,
+      "sugar": 50,
+      "protein": 59,
+      "note": "User reported this meal as yesterday on December 2, 2026 EST, so logged December 1. Confirmed all of both restaurant dressing cups consumed. Each mapped to the menu standard 3 oz entree-salad dressing serving, not a kitchen cup and not a 2 oz side-salad portion. Base salad excludes dressing; each dressing added exactly once. Actual portions not measured. Directly retrieved Texas Roadhouse branded Nutritionix menu, last updated 11/30/2026; corporate global-menu and nutrition pages returned HTTP 403 and suggested menu PDF returned 404, so the corporate outbound link could not be independently followed. Nutritionix table provided all recorded nutrients. Honey French stated 270 kcal retained despite macro-energy mismatch; not recalculated. No unreported rolls, butter, drinks, or meal time added."
     }
   ],
   "workouts": [],
   "complete_day": false,
-  "note": "One reported meal logged December 1, 2026; no exact meal time supplied. Leftover-photo correction estimates half of the separate mixed dipping sauce consumed; uncertain visual fraction, not measured. Plate and salad dressing unchanged. Photo-based high-side portion estimates; unknown brands and sausage type. Day remains incomplete."
+  "note": "One reported meal logged December 1, 2026; no exact meal time supplied. Leftover-photo correction estimates half of the separate mixed dipping sauce consumed; uncertain visual fraction, not measured. Plate and salad dressing unchanged. Photo-based high-side portion estimates; unknown brands and sausage type. Day remains incomplete. Added Texas Roadhouse Chicken Critter Salad and one full standard entree serving cup each of Bleu Cheese and Honey French dressings. Day remains incomplete."
 }
