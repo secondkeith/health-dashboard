@@ -5,12 +5,12 @@
     {
       "id": "2026-12-03-bbq-chicken-boneless-honey-garlic-secret-sauce",
       "time": "Time not reported",
-      "name": "bb.q Chicken boneless: 6 Honey Garlic + 6 Secret Sauce (12 pieces consumed)",
+      "name": "bb.q Chicken boneless: 7 Honey Garlic + 6 Secret Sauce (13 pieces consumed)",
       "estimated": true,
       "components": [
         {
-          "name": "bb.q Chicken Honey Garlic boneless, 6 pieces",
-          "quantity": 6,
+          "name": "bb.q Chicken Honey Garlic boneless, 7 pieces",
+          "quantity": 7,
           "unit": "pieces",
           "estimated": true,
           "source": "https://bbqchicken.com/wp-content/uploads/2024/02/bbq_chicken_nutrition_info.pdf",
@@ -32,22 +32,22 @@
             "iron_mg": 1.4672,
             "potassium_mg": 860
           },
-          "serving_multiplier": 0.75,
+          "serving_multiplier": 0.875,
           "note": "Assumes consumed pieces match the standard boneless pieces in the official eight-piece serving; no measured weight. Sauce is included. Not wings or whole chicken.",
-          "calories": 510.0,
-          "fat": 16.5,
-          "saturated_fat": 3.375,
+          "calories": 595.0,
+          "fat": 19.25,
+          "saturated_fat": 3.9375,
           "trans_fat": 0.0,
-          "cholesterol_mg": 101.25,
-          "carbs": 36.75,
+          "cholesterol_mg": 118.125,
+          "carbs": 42.875,
           "fiber": 0.0,
-          "sugar": 1.5,
-          "protein": 54.0,
+          "sugar": 1.75,
+          "protein": 63.0,
           "vitamin_d_mcg": 0.0,
-          "sodium_mg": 832.5,
-          "calcium_mg": 18.8076,
-          "iron_mg": 1.1004,
-          "potassium_mg": 645.0
+          "sodium_mg": 971.25,
+          "calcium_mg": 21.9422,
+          "iron_mg": 1.2838,
+          "potassium_mg": 752.5
         },
         {
           "name": "bb.q Chicken Secret Sauce boneless, 6 pieces",
@@ -92,24 +92,24 @@
         }
       ],
       "source": "https://bbqchicken.com/wp-content/uploads/2024/02/bbq_chicken_nutrition_info.pdf",
-      "note": "Reported December 4 as yesterday: December 3, 2026 (America/New_York). Purchased 20 boneless pieces, 10 Honey Garlic and 10 Secret Sauce, but consumed ONLY 6 of each, 12 total. Remaining 4 of each (8 pieces) were not consumed and are not logged on this or any future date. No sides, drinks, dips or radish reported or included. Standard piece size is assumed; restaurant portions and sauce coverage vary. Official nutrition uses substantially different fat/protein profiles for the two flavors; published values retained rather than averaged. Secret Sauce lists 6,000 mg sodium per 8 pieces (4,500 mg for 6); unusually high, retained as printed, not independently lab-validated or silently corrected. No exact time or meal category invented; branch not confirmed.",
-      "calories": 1305.0,
-      "fat": 57.0,
-      "saturated_fat": 11.625,
+      "note": "Reported December 4 as yesterday: December 3, 2026 (America/New_York). User explicitly corrected the miscount: consumed 7 Honey Garlic and 6 Secret Sauce boneless pieces, 13 total, including one additional Honey Garlic piece. Original order was 10 of each flavor. Per the later confirmed report, the remaining 3 Honey Garlic and 4 Secret Sauce pieces were consumed December 4 and are logged separately on that date, not in this meal. No sides, drinks, dips or radish reported or included. Standard piece size is assumed; restaurant portions and sauce coverage vary. Official nutrition uses substantially different fat/protein profiles for the two flavors; published values retained rather than averaged. Secret Sauce lists 6,000 mg sodium per 8 pieces (4,500 mg for 6); unusually high, retained as printed, not independently lab-validated or silently corrected. No exact time or meal category invented; branch not confirmed.",
+      "calories": 1390.0,
+      "fat": 59.75,
+      "saturated_fat": 12.1875,
       "trans_fat": 0.0,
-      "cholesterol_mg": 183.75,
-      "carbs": 105.75,
+      "cholesterol_mg": 200.625,
+      "carbs": 111.875,
       "fiber": 0.375,
-      "sugar": 3.0,
-      "protein": 93.75,
+      "sugar": 3.25,
+      "protein": 102.75,
       "vitamin_d_mcg": 7.98,
-      "sodium_mg": 5332.5,
-      "calcium_mg": 43.461600000000004,
-      "iron_mg": 2.6964,
-      "potassium_mg": 1717.5
+      "sodium_mg": 5471.25,
+      "calcium_mg": 46.596199999999996,
+      "iron_mg": 2.8798000000000004,
+      "potassium_mg": 1825.0
     }
   ],
   "workouts": [],
   "complete_day": false,
-  "note": "Only reported consumed chicken logged. Day incomplete. Eight leftover pieces excluded; no future consumption assumed."
+  "note": "Only December 3 consumption logged: 7 Honey Garlic + 6 Secret Sauce, 13 total. Day incomplete. Remaining 3 Honey Garlic + 4 Secret Sauce pieces were later confirmed consumed December 4 and logged separately."
 }
