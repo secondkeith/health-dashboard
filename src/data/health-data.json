@@ -9645,10 +9645,10 @@
       "steps": null,
       "caloriesBurned": null,
       "restingHR": null,
-      "calories": 785.0,
-      "protein": 53.5,
-      "fat": 35.25,
-      "carbs": 64.375,
+      "calories": 1721.5700000000002,
+      "protein": 110.37100000000001,
+      "fat": 71.531,
+      "carbs": 160.245,
       "meals": [
         {
           "id": "2026-12-04-bbq-chicken-boneless-honey-garlic-secret-sauce",
@@ -9755,6 +9755,152 @@
           "calcium_mg": 25.8398,
           "iron_mg": 1.6142,
           "potassium_mg": 1037.5
+        },
+        {
+          "id": "2026-12-04-christies-mediterranean-shrimp-pasta",
+          "time": "Dinner \u2014 exact time not reported",
+          "name": "Christie's Mediterranean shrimp pasta \u2014 farfalle, five large shrimp, mushrooms and greens (photo estimate)",
+          "estimated": true,
+          "components": [
+            {
+              "name": "Cooked farfalle pasta",
+              "estimated": true,
+              "quantity": 267.5,
+              "unit": "g",
+              "source": "https://fdc.nal.usda.gov/food-details/169737/nutrients",
+              "source_record": "Pasta, cooked, enriched, without added salt; USDA SR Legacy, retrieved via USDA API December 4, 2026; nutrients per 100 g.",
+              "reference_nutrients_per_100g": {
+                "calories": 158.0,
+                "protein": 5.8,
+                "fat": 0.93,
+                "carbs": 30.86
+              },
+              "note": "Photo-based high-side portion: about 2.5 cups cooked bowties (USDA farfalle portion 107 g/cup). Rough visual range 2\u20132.5 cups; mound includes vegetables and is not all pasta. Not a measured weight.",
+              "calories": 422.65,
+              "protein": 15.515,
+              "fat": 2.488,
+              "carbs": 82.55
+            },
+            {
+              "name": "Five large cooked shrimp, edible meat",
+              "estimated": true,
+              "quantity": 125,
+              "unit": "g",
+              "source": "https://fdc.nal.usda.gov/food-details/175180/nutrients",
+              "source_record": "Crustaceans, shrimp, cooked; USDA SR Legacy, retrieved via USDA API December 4, 2026; nutrients per 100 g.",
+              "reference_nutrients_per_100g": {
+                "calories": 99.0,
+                "protein": 23.98,
+                "fat": 0.28,
+                "carbs": 0.2
+              },
+              "note": "Five visible shrimp; assume about 25 g cooked edible meat each, excluding tails. Weight not measured.",
+              "calories": 123.75,
+              "protein": 29.975,
+              "fat": 0.35,
+              "carbs": 0.25
+            },
+            {
+              "name": "Sliced mushrooms",
+              "estimated": true,
+              "quantity": 75,
+              "unit": "g",
+              "source": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+              "source_record": "Mushrooms, white, cooked, boiled, drained, without salt; USDA SR Legacy, retrieved via USDA API December 4, 2026; nutrients per 100 g.",
+              "reference_nutrients_per_100g": {
+                "calories": 28.0,
+                "protein": 2.17,
+                "fat": 0.47,
+                "carbs": 5.29
+              },
+              "note": "Visible mushrooms; cooked unsalted mushroom reference used as a composition proxy, with cooking fat counted separately.",
+              "calories": 21.0,
+              "protein": 1.627,
+              "fat": 0.352,
+              "carbs": 3.967
+            },
+            {
+              "name": "Wilted greens and microgreens",
+              "estimated": true,
+              "quantity": 45,
+              "unit": "g",
+              "source": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+              "source_record": "Spinach, raw; USDA SR Legacy, retrieved via USDA API December 4, 2026; nutrients per 100 g.",
+              "reference_nutrients_per_100g": {
+                "calories": 23.0,
+                "protein": 2.86,
+                "fat": 0.39,
+                "carbs": 3.63
+              },
+              "note": "Visible wilted greens appear spinach-like plus microgreens; model as about 40 g raw-equivalent spinach and 5 g garnish using spinach proxy. Identity and weight not verified.",
+              "calories": 10.35,
+              "protein": 1.287,
+              "fat": 0.176,
+              "carbs": 1.633
+            },
+            {
+              "name": "Light grated cheese garnish",
+              "estimated": true,
+              "quantity": 8,
+              "unit": "g",
+              "source": "https://fdc.nal.usda.gov/food-details/171247/nutrients",
+              "source_record": "Cheese, parmesan, grated; USDA SR Legacy, retrieved via USDA API December 4, 2026; nutrients per 100 g.",
+              "reference_nutrients_per_100g": {
+                "calories": 420.0,
+                "protein": 28.42,
+                "fat": 27.84,
+                "carbs": 13.91
+              },
+              "note": "Visible light grated cheese; Parmesan is a nutrition proxy, not confirmed cheese identity.",
+              "calories": 33.6,
+              "protein": 2.274,
+              "fat": 2.227,
+              "carbs": 1.113
+            },
+            {
+              "name": "Green herb sauce: pesto-equivalent model",
+              "estimated": true,
+              "quantity": 63,
+              "unit": "g",
+              "source": "https://fdc.nal.usda.gov/food-details/171579/nutrients",
+              "source_record": "Sauce, pesto, ready-to-serve, refrigerated; USDA SR Legacy, retrieved via USDA API December 4, 2026; nutrients per 100 g.",
+              "reference_nutrients_per_100g": {
+                "calories": 418.0,
+                "protein": 9.83,
+                "fat": 37.6,
+                "carbs": 10.09
+              },
+              "note": "Glossy green herb sauce appears pesto-like. Model approximately 1/4 cup pesto-equivalent for energy and macros, not a verified recipe or measured volume. Cream, butter, nuts and exact herbs are NOT confirmed. No separate cream allowance added.",
+              "calories": 263.34,
+              "protein": 6.193,
+              "fat": 23.688,
+              "carbs": 6.357
+            },
+            {
+              "name": "Additional cooking-fat allowance",
+              "estimated": true,
+              "quantity": 7,
+              "unit": "g",
+              "source": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+              "source_record": "Oil, olive, salad or cooking; USDA SR Legacy, retrieved via USDA API December 4, 2026; nutrients per 100 g.",
+              "reference_nutrients_per_100g": {
+                "calories": 884.0,
+                "protein": 0.0,
+                "fat": 100.0,
+                "carbs": 0.0
+              },
+              "note": "Assumed approximately 1.5 tsp oil-equivalent cooking fat beyond the pesto proxy across shrimp and vegetables. This is a high-side modeling allowance, not visually confirmed olive oil or butter; no additional butter/cream stacked on top.",
+              "calories": 61.88,
+              "protein": 0.0,
+              "fat": 7.0,
+              "carbs": 0.0
+            }
+          ],
+          "note": "Three user photos show ONE dish, counted once. Entire pictured plate assumed consumed pending any leftovers correction. Photo-based high-side estimate, not restaurant nutrition: approximately 2.5 cups cooked farfalle, five large shrimp (125 g edible cooked meat), mushrooms, wilted greens, microgreens and light grated cheese. Sauce is the largest uncertainty: pesto-equivalent plus a modest cooking-fat allowance is a model only; pesto, cream, butter and exact recipe are not verified. Prior online menu was stale and was not used as a definitive recipe. No olives, tomatoes or feta inferred; no bread, drinks or background items logged. Plausible whole-plate range approximately 750\u20131100 kcal, not a statistical confidence interval.",
+          "calories": 936.57,
+          "protein": 56.871,
+          "fat": 36.281,
+          "carbs": 95.87
         }
       ],
       "weight": null,
