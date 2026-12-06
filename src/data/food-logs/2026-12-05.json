@@ -5,16 +5,16 @@
     {
       "id": "2026-12-05-taliercios-mel-brooks-roll-half",
       "time": "Time not reported",
-      "name": "Taliercio’s Mel Brooks, roll size — half consumed only",
+      "name": "Taliercio\u2019s Mel Brooks, roll size \u2014 whole sandwich consumed",
       "estimated": true,
-      "calories": 902.4,
-      "protein": 74.2,
-      "fat": 47.4,
-      "carbs": 50.0,
+      "calories": 1804.8,
+      "protein": 148.4,
+      "fat": 94.8,
+      "carbs": 100.0,
       "components": [
         {
-          "name": "Corned beef brisket, estimated eaten half allocation",
-          "quantity_g": 140,
+          "name": "Corned beef brisket, estimated whole-sandwich allocation",
+          "quantity_g": 280,
           "estimated": true,
           "reference_serving_g": 56,
           "reference_nutrients": {
@@ -25,14 +25,14 @@
           },
           "source": "https://boarshead.com/products/detail/206-1st-cut-cooked-choice-corned-brisket/nutrition",
           "note": "Manufacturer First Cut Cooked Corned Beef Brisket proxy; restaurant brand and actual weight unknown.",
-          "calories": 200.0,
-          "protein": 30.0,
-          "fat": 10.0,
+          "calories": 400.0,
+          "protein": 60.0,
+          "fat": 20.0,
           "carbs": 0.0
         },
         {
-          "name": "Pastrami brisket, estimated eaten half allocation",
-          "quantity_g": 140,
+          "name": "Pastrami brisket, estimated whole-sandwich allocation",
+          "quantity_g": 280,
           "estimated": true,
           "reference_serving_g": 56,
           "reference_nutrients": {
@@ -43,14 +43,14 @@
           },
           "source": "https://boarshead.com/products/detail/210-1st-cut-choice-pastrami-brisket/nutrition",
           "note": "Manufacturer First Cut Pastrami Brisket proxy; approximately equal meat split assumed, not measured.",
-          "calories": 225.0,
-          "protein": 30.0,
-          "fat": 10.0,
-          "carbs": 5.0
+          "calories": 450.0,
+          "protein": 60.0,
+          "fat": 20.0,
+          "carbs": 10.0
         },
         {
-          "name": "Half of a large poppyseed deli roll",
-          "quantity_g": 55,
+          "name": "Whole large poppyseed deli roll",
+          "quantity_g": 110,
           "estimated": true,
           "reference_serving_g": 70.8738078125,
           "reference_nutrients": {
@@ -60,15 +60,15 @@
             "carbs": 38
           },
           "source": "https://martinsfoods.com/groceries/product/our-brand-kaiser-rolls-8-ct-20-oz-pkg/352497",
-          "note": "Own-brand bakery Kaiser-roll label proxy (20 oz / 8 rolls). Assumes full photographed roll approximately 110 g, only half allocated here. Poppyseed variant and exact bakery unknown; not panini/hero bread.",
-          "calories": 147.4,
-          "protein": 4.7,
-          "fat": 1.9,
-          "carbs": 29.5
+          "note": "Own-brand bakery Kaiser-roll label proxy (20 oz / 8 rolls). Assumes full photographed roll approximately 110 g, all consumed. Poppyseed variant and exact bakery unknown; not panini/hero bread.",
+          "calories": 294.8,
+          "protein": 9.4,
+          "fat": 3.8,
+          "carbs": 59.0
         },
         {
           "name": "Imported Swiss cheese",
-          "quantity_g": 28,
+          "quantity_g": 56,
           "estimated": true,
           "reference_serving_g": 28,
           "reference_nutrients": {
@@ -78,15 +78,15 @@
             "carbs": 0.99
           },
           "source": "https://boarshead.com/products/detail/642518274-gold-label-imported-switzerland-swiss-cheese/nutrition",
-          "note": "Manufacturer imported Switzerland Swiss proxy; one ounce allocated to eaten half.",
-          "calories": 110.0,
-          "protein": 9.0,
-          "fat": 8.0,
-          "carbs": 1.0
+          "note": "Manufacturer imported Switzerland Swiss proxy; two ounces assumed for the whole sandwich, not measured.",
+          "calories": 220.0,
+          "protein": 18.0,
+          "fat": 16.0,
+          "carbs": 2.0
         },
         {
           "name": "Creamy coleslaw",
-          "quantity_g": 55,
+          "quantity_g": 110,
           "estimated": true,
           "reference_serving_g": 110,
           "reference_nutrients": {
@@ -96,15 +96,15 @@
             "carbs": 19
           },
           "source": "https://www.resers.com/product/cole-slaw/",
-          "note": "Manufacturer mayonnaise-based coleslaw proxy, approximately 1/4 cup in eaten half. Includes its own dressing; not sauerkraut.",
-          "calories": 80.0,
-          "protein": 0.5,
-          "fat": 4.5,
-          "carbs": 9.5
+          "note": "Manufacturer mayonnaise-based coleslaw proxy, approximately 1/2 cup in whole sandwich. Includes its own dressing; not sauerkraut.",
+          "calories": 160.0,
+          "protein": 1.0,
+          "fat": 9.0,
+          "carbs": 19.0
         },
         {
           "name": "Russian dressing",
-          "quantity_g": 30,
+          "quantity_g": 60,
           "estimated": true,
           "reference_serving_g": 30,
           "reference_nutrients": {
@@ -114,11 +114,11 @@
             "carbs": 5
           },
           "source": "https://kensfoodservice.com/products/ke0815-deluxe-russian-dressing",
-          "note": "Manufacturer Deluxe Russian dressing proxy, approximately 2 tbsp in eaten half; additional to the dressing inherent in coleslaw.",
-          "calories": 140.0,
+          "note": "Manufacturer Deluxe Russian dressing proxy, approximately 4 tbsp in whole sandwich; additional to the dressing inherent in coleslaw.",
+          "calories": 280.0,
           "protein": 0.0,
-          "fat": 13.0,
-          "carbs": 5.0
+          "fat": 26.0,
+          "carbs": 10.0
         }
       ],
       "source": "https://www.talierciosslice.com/",
@@ -127,8 +127,8 @@
         "1578968969832964231"
       ],
       "reported_at": "2026-12-05T18:06:50.325-05:00",
-      "portion_fraction_consumed": 0.5,
-      "note": "Only the half Keith explicitly reported already eaten is logged. Both photos show the remaining HALF, used as a comparable portion proxy, not additional consumption. User subsequently identified Taliercio’s Mel Brooks and roll size; roll overrides menu Panini naming. Menu identifies corned beef and pastrami brisket, imported Swiss, coleslaw and Russian dressing. High-side photo model: 280 g (about 10 oz) meat in eaten half, approximately equal split; 55 g bread (half an assumed 110 g full roll), 28 g Swiss, 55 g coleslaw and 30 g Russian. Dense tall meat stack supports a generous meat allowance; no scale reference, actual meat fat/weight and condiment amounts unknown. Moderate cheese/slaw/sauce allowances avoid stacking every possible maximum. First-cut deli-meat labels are composition proxies, not verified restaurant brands or nutrition. No official Taliercio’s nutrition found. Component sum approximately 900 kcal; macros approximate. No extra butter/oil, sauerkraut, sides, drinks or remaining-half consumption inferred. Original message snowflake converted to America/New_York determines food date; report time is not asserted as meal time."
+      "portion_fraction_consumed": 1.0,
+      "note": "Keith explicitly confirmed: \u201cI ate the whole thing.\u201d The whole roll-size sandwich is now logged, replacing the prior half-only entry under the same stable ID. Assumes two equal halves: all estimated component quantities and nutrients from the prior half model are doubled; serving-reference baselines are unchanged. Earlier photos of the then-remaining half are portion evidence, not additional sandwiches. User identified Taliercio\u2019s Mel Brooks and roll size; roll overrides menu Panini naming. Retained menu identification: corned beef and pastrami brisket, imported Swiss, coleslaw and Russian dressing. High-side photo model for the whole sandwich: 560 g meat, approximately equal split, 110 g bread, 56 g Swiss, 110 g coleslaw and 60 g Russian dressing. Portions and the equal-half allocation are assumptions, not measured weights; actual meat fat/weight and condiment amounts remain unknown. First-cut deli-meat labels and other retained ingredient references are composition proxies, not verified restaurant brands or official restaurant nutrition. This correction reuses stored references without a new source lookup. Component sum 1804.8 kcal; macros approximate. No extra butter/oil, sauerkraut, sides or drinks inferred. Food date remains December 5, 2026; original report timestamp is retained as provenance, not asserted as meal time. Whole-sandwich consumption does not confirm the day complete."
     }
   ],
   "workouts": [],
