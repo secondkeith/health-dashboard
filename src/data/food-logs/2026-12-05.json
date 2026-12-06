@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-05",
+  "weight": null,
+  "items": [
+    {
+      "id": "2026-12-05-taliercios-mel-brooks-roll-half",
+      "time": "Time not reported",
+      "name": "Taliercio’s Mel Brooks, roll size — half consumed only",
+      "estimated": true,
+      "calories": 902.4,
+      "protein": 74.2,
+      "fat": 47.4,
+      "carbs": 50.0,
+      "components": [
+        {
+          "name": "Corned beef brisket, estimated eaten half allocation",
+          "quantity_g": 140,
+          "estimated": true,
+          "reference_serving_g": 56,
+          "reference_nutrients": {
+            "calories": 80,
+            "protein": 12,
+            "fat": 4,
+            "carbs": 0
+          },
+          "source": "https://boarshead.com/products/detail/206-1st-cut-cooked-choice-corned-brisket/nutrition",
+          "note": "Manufacturer First Cut Cooked Corned Beef Brisket proxy; restaurant brand and actual weight unknown.",
+          "calories": 200.0,
+          "protein": 30.0,
+          "fat": 10.0,
+          "carbs": 0.0
+        },
+        {
+          "name": "Pastrami brisket, estimated eaten half allocation",
+          "quantity_g": 140,
+          "estimated": true,
+          "reference_serving_g": 56,
+          "reference_nutrients": {
+            "calories": 90,
+            "protein": 12,
+            "fat": 4,
+            "carbs": 2
+          },
+          "source": "https://boarshead.com/products/detail/210-1st-cut-choice-pastrami-brisket/nutrition",
+          "note": "Manufacturer First Cut Pastrami Brisket proxy; approximately equal meat split assumed, not measured.",
+          "calories": 225.0,
+          "protein": 30.0,
+          "fat": 10.0,
+          "carbs": 5.0
+        },
+        {
+          "name": "Half of a large poppyseed deli roll",
+          "quantity_g": 55,
+          "estimated": true,
+          "reference_serving_g": 70.8738078125,
+          "reference_nutrients": {
+            "calories": 190,
+            "protein": 6,
+            "fat": 2.5,
+            "carbs": 38
+          },
+          "source": "https://martinsfoods.com/groceries/product/our-brand-kaiser-rolls-8-ct-20-oz-pkg/352497",
+          "note": "Own-brand bakery Kaiser-roll label proxy (20 oz / 8 rolls). Assumes full photographed roll approximately 110 g, only half allocated here. Poppyseed variant and exact bakery unknown; not panini/hero bread.",
+          "calories": 147.4,
+          "protein": 4.7,
+          "fat": 1.9,
+          "carbs": 29.5
+        },
+        {
+          "name": "Imported Swiss cheese",
+          "quantity_g": 28,
+          "estimated": true,
+          "reference_serving_g": 28,
+          "reference_nutrients": {
+            "calories": 110,
+            "protein": 9,
+            "fat": 8,
+            "carbs": 0.99
+          },
+          "source": "https://boarshead.com/products/detail/642518274-gold-label-imported-switzerland-swiss-cheese/nutrition",
+          "note": "Manufacturer imported Switzerland Swiss proxy; one ounce allocated to eaten half.",
+          "calories": 110.0,
+          "protein": 9.0,
+          "fat": 8.0,
+          "carbs": 1.0
+        },
+        {
+          "name": "Creamy coleslaw",
+          "quantity_g": 55,
+          "estimated": true,
+          "reference_serving_g": 110,
+          "reference_nutrients": {
+            "calories": 160,
+            "protein": 1,
+            "fat": 9,
+            "carbs": 19
+          },
+          "source": "https://www.resers.com/product/cole-slaw/",
+          "note": "Manufacturer mayonnaise-based coleslaw proxy, approximately 1/4 cup in eaten half. Includes its own dressing; not sauerkraut.",
+          "calories": 80.0,
+          "protein": 0.5,
+          "fat": 4.5,
+          "carbs": 9.5
+        },
+        {
+          "name": "Russian dressing",
+          "quantity_g": 30,
+          "estimated": true,
+          "reference_serving_g": 30,
+          "reference_nutrients": {
+            "calories": 140,
+            "protein": 0,
+            "fat": 13,
+            "carbs": 5
+          },
+          "source": "https://kensfoodservice.com/products/ke0815-deluxe-russian-dressing",
+          "note": "Manufacturer Deluxe Russian dressing proxy, approximately 2 tbsp in eaten half; additional to the dressing inherent in coleslaw.",
+          "calories": 140.0,
+          "protein": 0.0,
+          "fat": 13.0,
+          "carbs": 5.0
+        }
+      ],
+      "source": "https://www.talierciosslice.com/",
+      "source_messages": [
+        "1578910551952720043",
+        "1578968969832964231"
+      ],
+      "reported_at": "2026-12-05T18:06:50.325-05:00",
+      "portion_fraction_consumed": 0.5,
+      "note": "Only the half Keith explicitly reported already eaten is logged. Both photos show the remaining HALF, used as a comparable portion proxy, not additional consumption. User subsequently identified Taliercio’s Mel Brooks and roll size; roll overrides menu Panini naming. Menu identifies corned beef and pastrami brisket, imported Swiss, coleslaw and Russian dressing. High-side photo model: 280 g (about 10 oz) meat in eaten half, approximately equal split; 55 g bread (half an assumed 110 g full roll), 28 g Swiss, 55 g coleslaw and 30 g Russian. Dense tall meat stack supports a generous meat allowance; no scale reference, actual meat fat/weight and condiment amounts unknown. Moderate cheese/slaw/sauce allowances avoid stacking every possible maximum. First-cut deli-meat labels are composition proxies, not verified restaurant brands or nutrition. No official Taliercio’s nutrition found. Component sum approximately 900 kcal; macros approximate. No extra butter/oil, sauerkraut, sides, drinks or remaining-half consumption inferred. Original message snowflake converted to America/New_York determines food date; report time is not asserted as meal time."
+    }
+  ],
+  "workouts": [],
+  "complete_day": false
+}
