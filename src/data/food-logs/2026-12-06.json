@@ -180,6 +180,41 @@
       "reported_at": "2026-12-06T22:13:24.805-05:00",
       "portion_fraction_consumed": 1.0,
       "note": "Reported three slices TOTAL: one already eaten plus two pictured, not four or two. Follow-up \"Yup all pepperoni\" confirms topping type for all three. Photo shows modest small-to-moderate slices with cheese and pepperoni on a fairly thin/regular base; no giant New York slice assumption. Credible high-side estimate assumes approximately 100 g cooked pizza per slice (300 g total); neither weight nor diameter is measured. Unseen third slice is assumed comparable in size to the pictured slices; its pepperoni topping is confirmed. USDA cooked regular-crust pepperoni pizza is a nutrient-composition proxy only, not an identification of restaurant, brand, or frozen origin. Per assumed slice: 274 kcal, 14.38 g protein, 13.13 g fat, 24.69 g carbs; no extra oil or cheese added to the proxy. All three reported slices provisionally counted as consumed, without inventing a separate finished-meal confirmation. No beverage or unresolved earlier bottle added. Eastern date derived from original Discord message snowflake; report timestamp is provenance, not consumption time. Day remains incomplete."
+    },
+    {
+      "id": "2026-12-06-discord-1579354947810631741-virgin-strawberry-daiquiri",
+      "time": "Time not reported",
+      "name": "Virgin strawberry daiquiri \u2014 one frozen drink, whole serving provisional",
+      "estimated": true,
+      "calories": 380,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 94,
+      "alcohol_g": 0,
+      "portion_fraction_consumed": 1.0,
+      "source_messages": [
+        "1579354947810631741"
+      ],
+      "reported_at": "2026-12-06T23:32:42.554-05:00",
+      "estimated_finished_volume_fl_oz_range": [
+        12,
+        16
+      ],
+      "estimated_calorie_range": [
+        285.0,
+        380
+      ],
+      "modeled_mixer_fl_oz": 8,
+      "reference_serving_fl_oz": 4,
+      "reference_nutrients": {
+        "calories": 190,
+        "protein": 0,
+        "fat": 0,
+        "carbs": 47
+      },
+      "source": "https://dailyscocktails.com/ready-to-mix/strawberry/",
+      "recipe_source": "https://dailyscocktails.com/recipes/strawberry-daiquiri/",
+      "note": "User explicitly specifies VIRGIN: no alcohol included. Photo shows one tall tapered tumbler with red frozen strawberry drink below the rim; no whipped cream or extras visible. Broad visual working range approximately 12\u201316 fl oz finished drink, not a measured glass capacity. High-side model uses 8 fl oz strawberry mixer plus ice/water (not 16 fl oz undiluted mixer); recipe, actual volume and dilution unknown. Daily's manufacturer recipe makes an 8 fl oz drink from 4 fl oz strawberry mix, 1 cup ice and 1 fl oz rum. For this VIRGIN proxy only, rum is omitted/replaced with water; scaling that recipe to an assumed 12\u201316 fl oz finished serving uses 6\u20138 fl oz mixer, approximately 285\u2013380 kcal. Log 380 kcal and 94 g carbs at the credible upper end. Manufacturer mixer label: 190 kcal, 47 g carbs, 0 g protein and 0 g fat per 4 fl oz. Manufacturer page content was recovered through search-index extracts after direct requests returned 403; not a successful direct live-page fetch. This is a composition/recipe proxy, not identification of the consumed brand or venue or verified restaurant nutrition. No extra syrup, fruit, whipped cream, garnish or alcohol added on top of the mixer model. Headspace is not evidence of leftovers or a reason to charge full glass capacity as syrup. One whole serving provisionally counted pending a leftovers correction. No prior unresolved bottle included. Date derived from Discord snowflake in America/New_York; report time is provenance only, not consumption time. Day remains incomplete."
     }
   ],
   "workouts": [],
