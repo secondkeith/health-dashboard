@@ -152,6 +152,34 @@
       "reported_at": "2026-12-06T15:05:50.773-05:00",
       "portion_fraction_consumed": 1.0,
       "note": "Original report: Roast beef with au ju, spaghetti bolinease, and 3 hot dogs with BBQ sauce. Both photos show ONE same plate, not two servings. Credible upper-end photo estimate with generous pasta/meaty sauce and visible BBQ, not stacked component maxima. Whole pictured plate is provisionally logged as consumed pending any leftovers correction; no explicit finished-plate claim. Approximate portions: 150 g total cooked hot dogs, 68 g BBQ, 180 g cooked roast beef, 60 g prepared au jus, 250 g cooked spaghetti, and 250 g bolognese modeled as 150 g cooked ground beef plus 100 g prepared tomato pasta sauce. Nutrient composition comes from directly retrieved USDA SR28 primary-source PDFs; brands, meat blend/cut, weights, and recipe are proxies, not restaurant nutrition or measurements. No buns, extra butter/oil, cheese, background food/drinks, or earlier unresolved bottle included. Date derived from original Discord snowflake in America/New_York; report timestamp is provenance only, not an invented meal clock. Day remains incomplete."
+    },
+    {
+      "id": "2026-12-06-discord-1579334992364830801-pizza",
+      "time": "Time not reported",
+      "name": "Pepperoni pizza \u2014 3 slices total (1 already eaten + 2 pictured)",
+      "estimated": true,
+      "calories": 822,
+      "protein": 43.1,
+      "fat": 39.4,
+      "carbs": 74.1,
+      "quantity_slices": 3,
+      "quantity_g": 300,
+      "reference_serving_g": 100,
+      "reference_nutrients": {
+        "calories": 274,
+        "protein": 14.38,
+        "fat": 13.13,
+        "carbs": 24.69
+      },
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg21.pdf",
+      "source_record": "USDA SR28 NDB 22903; Pizza, pepperoni topping, regular crust, frozen, cooked; PDF page 862",
+      "source_messages": [
+        "1579334992364830801",
+        "1579335311987707925"
+      ],
+      "reported_at": "2026-12-06T22:13:24.805-05:00",
+      "portion_fraction_consumed": 1.0,
+      "note": "Reported three slices TOTAL: one already eaten plus two pictured, not four or two. Follow-up \"Yup all pepperoni\" confirms topping type for all three. Photo shows modest small-to-moderate slices with cheese and pepperoni on a fairly thin/regular base; no giant New York slice assumption. Credible high-side estimate assumes approximately 100 g cooked pizza per slice (300 g total); neither weight nor diameter is measured. Unseen third slice is assumed comparable in size to the pictured slices; its pepperoni topping is confirmed. USDA cooked regular-crust pepperoni pizza is a nutrient-composition proxy only, not an identification of restaurant, brand, or frozen origin. Per assumed slice: 274 kcal, 14.38 g protein, 13.13 g fat, 24.69 g carbs; no extra oil or cheese added to the proxy. All three reported slices provisionally counted as consumed, without inventing a separate finished-meal confirmation. No beverage or unresolved earlier bottle added. Eastern date derived from original Discord message snowflake; report timestamp is provenance, not consumption time. Day remains incomplete."
     }
   ],
   "workouts": [],
