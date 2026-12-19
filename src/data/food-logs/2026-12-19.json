@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "weight": null,
+  "items": [
+    {
+      "id": "2026-12-19-grape-hi-chew",
+      "name": "Grape HI-CHEW, full 50 g pack",
+      "time": "Snack",
+      "grams": 50,
+      "servings": 1,
+      "calories": 210,
+      "protein": null,
+      "fat": 5,
+      "carbs": 42,
+      "sugar": 32,
+      "added_sugar": 32,
+      "saturated_fat": 4.5,
+      "trans_fat": 0,
+      "sodium_mg": 0,
+      "estimated": false,
+      "note": "Full package confirmed. Photographed label lists less than 1 g protein; exact amount unknown."
+    }
+  ],
+  "workouts": [],
+  "complete_day": false
+}

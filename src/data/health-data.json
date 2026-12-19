@@ -11235,6 +11235,41 @@
       "nutrition_source": "food-logs/2026-12-16.json",
       "macros_complete": true,
       "complete_day": false
+    },
+    {
+      "date": "2026-12-19",
+      "steps": null,
+      "caloriesBurned": null,
+      "restingHR": null,
+      "calories": 210,
+      "protein": null,
+      "fat": 5,
+      "carbs": 42,
+      "meals": [
+        {
+          "id": "2026-12-19-grape-hi-chew",
+          "name": "Grape HI-CHEW, full 50 g pack",
+          "time": "Snack",
+          "grams": 50,
+          "servings": 1,
+          "calories": 210,
+          "protein": null,
+          "fat": 5,
+          "carbs": 42,
+          "sugar": 32,
+          "added_sugar": 32,
+          "saturated_fat": 4.5,
+          "trans_fat": 0,
+          "sodium_mg": 0,
+          "estimated": false,
+          "note": "Full package confirmed. Photographed label lists less than 1 g protein; exact amount unknown."
+        }
+      ],
+      "weight": null,
+      "workouts": [],
+      "nutrition_source": "food-logs/2026-12-19.json",
+      "macros_complete": false,
+      "complete_day": false
     }
   ]
 }
