@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-23",
+  "weight": null,
+  "items": [
+    {
+      "id": "2026-12-23-original-spaghettios",
+      "name": "SpaghettiOs Original, whole can",
+      "time": "Meal",
+      "estimated": false,
+      "source": "https://www.campbells.com/products/spaghettios/spaghettios-original/",
+      "note": "Confirmed whole can without meatballs. Per-container photo label supplemented by matching manufacturer panel.",
+      "calories": 300,
+      "protein": 9,
+      "fat": 2.5,
+      "carbs": 61,
+      "fiber": 4,
+      "sugar": 19,
+      "added_sugar": 11,
+      "sodium_mg": 1010,
+      "saturated_fat": 1,
+      "trans_fat": 0,
+      "polyunsaturated_fat": 1,
+      "monounsaturated_fat": 0.5,
+      "cholesterol_mg": 5,
+      "vitamin_d_mcg": 0,
+      "calcium_mg": 50,
+      "iron_mg": 3,
+      "potassium_mg": 480,
+      "vitamin_a_mcg": 220,
+      "thiamin_mg": 0.45,
+      "riboflavin_mg": 0.4,
+      "niacin_mg": 4.6,
+      "folate_mcg_dfe": 220,
+      "folic_acid_mcg": 120
+    }
+  ],
+  "workouts": [],
+  "complete_day": false
+}
